@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="SKEEBAUBLE-GODOT"
+run/main_scene="uid://dgppy07acjw18"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [physics]
 
